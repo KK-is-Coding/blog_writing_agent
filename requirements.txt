@@ -1,0 +1,11 @@
+langgraph
+langchain-google-genai
+langchain-core
+langchain-community
+langsmith
+pydantic
+python-dotenv
+google-genai
+dotenv
+pandas
+streamlit

@@ -1,0 +1,1 @@
+"""Reducer subgraph: merge -> decide images -> generate and place."""
